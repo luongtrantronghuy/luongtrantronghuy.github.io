@@ -6,7 +6,7 @@ It's a static site (plain HTML, CSS and JavaScript, no build step) hosted on Git
 
 ## Run it locally
 
-You need a local web server rather than opening `index.html` straight from Finder, so links and scripts behave the way they do on the live site.
+You need a local web server: opening `index.html` straight from Finder shows only the header, home and footer, because the browser won't load the files in `sections/` from your disk.
 
 ### Option 1: Python (already installed on macOS)
 
@@ -28,12 +28,13 @@ The page reloads by itself every time you save a file.
 ### Seeing your changes
 
 - After editing, refresh the browser. If a CSS, JS or image change doesn't show up, do a hard refresh (`Cmd+Shift+R`).
-- The "See My Resume" button asks GitHub which PDF is in `assets/PDF/` **in the pushed repo**, not on your computer. So if you swap the PDF locally, the button may point to the old file name until you push. The link written in `index.html` is only used when GitHub can't be reached.
+- The "See My Resume" button asks GitHub which PDF is in `assets/PDF/` **in the pushed repo**, not on your computer. So if you swap the PDF locally, the button may point to the old file name until you push. The link written in `sections/About.html` is only used when GitHub can't be reached.
 
 ## Project layout
 
 ```
-index.html            the whole page
+index.html            header, home, footer; loads the sections below
+sections/             About, Skills, Qualification, Projects, Contact
 assets/CSS/style.css  styles, including the dark theme
 assets/JS/main.js     menu, skills, tabs, project pop-ups, theme toggle, resume link
 assets/img/           profile and About photos
@@ -42,8 +43,8 @@ assets/PDF/           resume (keep one PDF here)
 
 ## Updating content
 
-- **Resume:** replace the PDF in `assets/PDF/` (keep only one) and update the `href` on the `resume-link` button in `index.html`, so the backup link matches.
-- **Photos:** replace the file in `assets/img/`, then change the `?v=` tag on its link in `index.html` (for example to today's date) so visitors' browsers fetch the new photo.
+- **Resume:** replace the PDF in `assets/PDF/` (keep only one) and update the `href` on the `resume-link` button in `sections/About.html`, so the backup link matches.
+- **Photos:** replace the file in `assets/img/`, then change the `?v=` tag on its link (for example to today's date) so visitors' browsers fetch the new photo. The profile photo link is in `index.html`, the About photo link in `sections/About.html`.
 
 ## Publishing
 
