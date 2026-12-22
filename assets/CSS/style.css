@@ -759,17 +759,20 @@ img {
 
 .services__modal-content {
   position: relative;
+  width: 100%;
+  max-width: 360px;
   background-color: var(--container-color);
-  padding: 1.5rem;
+  padding: 1.25rem;
   border-radius: 0.5rem;
 }
 
 .services__modal-services {
-  row-gap: 1rem;
+  row-gap: 0.75rem;
 }
 
 .services__modal-service {
   display: flex;
+  font-size: var(--small-font-size);
 }
 
 .services__modal-title {
@@ -1168,18 +1171,19 @@ img {
     grid-template-columns: 0.5fr;
   }
 
+  /* Fixed-width cards; auto-fit drops empty columns so the cards stay centered */
   .services__container {
-    grid-template-columns: repeat(3, 218px);
+    grid-template-columns: repeat(auto-fit, 170px);
     justify-content: center;
   }
   .services__icon {
-    font-size: 2rem;
+    font-size: 1rem;
   }
   .services__content {
-    padding: 6rem 0 2rem 2.5rem;
+    padding: 4rem 1rem 1.5rem 1.5rem;
   }
   .services__modal-content {
-    width: 450px;
+    max-width: 450px;
   }
 
   .portfolio__img {
@@ -1223,7 +1227,7 @@ img {
   }
 
   .services__container {
-    grid-template-columns: repeat(3, 300px);
+    grid-template-columns: repeat(auto-fit, 200px);
   }
 
   .portfolio__content {
