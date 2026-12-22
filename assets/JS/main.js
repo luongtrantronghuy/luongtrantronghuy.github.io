@@ -181,3 +181,18 @@ themeButton.addEventListener('click', () => {
     localStorage.setItem('selected-icon', getCurrentIcon())
 })
 
+
+/*==================== RESUME LINK ====================*/
+// GitHub Pages can't list folders, so ask the GitHub API which PDF is in assets/PDF
+// and point the download button at it. The href in index.html stays as a fallback.
+const resumeLink = document.getElementById('resume-link')
+
+if (resumeLink) {
+    fetch('https://api.github.com/repos/luongtrantronghuy/luongtrantronghuy.github.io/contents/assets/PDF')
+        .then(res => res.ok ? res.json() : Promise.reject(res.status))
+        .then(files => {
+            const pdf = files.find(f => f.type === 'file' && f.name.toLowerCase().endsWith('.pdf'))
+            if (pdf) resumeLink.href = 'assets/PDF/' + encodeURIComponent(pdf.name)
+        })
+        .catch(() => { /* keep the fallback href */ })
+}
