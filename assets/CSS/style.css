@@ -366,11 +366,21 @@ img {
 }
 
 /* About */
+.about__container {
+  grid-template-columns: 1fr;
+  justify-items: center;
+}
+
 .about__img {
-  width: 200px;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
   border-radius: 0.5rem;
-  justify-self: center;
-  align-self: center;
+}
+
+.about__data {
+  width: 100%;
+  max-width: 640px;
 }
 
 .about__description {
@@ -981,7 +991,6 @@ img {
     justify-self: center;
   }
 
-  .about__container,
   .skills__container,
   .portfolio__content,
   .contact__container,
@@ -1059,22 +1068,6 @@ img {
   }
   .home__scroll-button {
     margin-left: 3rem;
-  }
-
-  .about__container {
-    column-gap: 5rem;
-  }
-  .about__img {
-    width: 350px;
-  }
-  .about__description {
-    text-align: initial;
-  }
-  .about__info {
-    justify-content: space-between;
-  }
-  .about__buttons {
-    justify-content: initial;
   }
 
   .qualification__tabs {
