@@ -3,67 +3,121 @@
     <h2 class="section__title">Qualification</h2>
     <span class="section__subtitle">My academic and professional journey</span>
 
-    <!-- Horizontal timeline, oldest on the left. Each qualification__item is one point on the line:
-         a qualification__card--work card shows above the line, a qualification__card--education card below it. -->
-    <div class="qualification__container__horizontal container">
-        <div class="qualification__legend">
-            <span class="qualification__legend-label qualification__legend-label--work">
-                <i class="uil uil-briefcase-alt qualification__icon"></i> Work
-            </span>
-            <span class="qualification__legend-label qualification__legend-label--education">
-                <i class="uil uil-graduation-cap qualification__icon"></i> Education
-            </span>
+    <!-- Vertical timeline, oldest at the top. Each qualification__entry is one point on the line:
+         the year on the left, a dot on the line, and one or more cards on the right.
+         qualification__card--work / --education sets the Work or Education tag.
+         Add qualification__card--highlight to any card to make it stand out. -->
+    <div class="qualification__container__vertical container">
+
+        <!-- 2026 -->
+        <div class="qualification__entry">
+            <span class="qualification__year">2026</span>
+            <span class="qualification__dot"></span>
+            <div class="qualification__cards">
+                <div class="qualification__card qualification__card--education">
+                    <span class="qualification__tag"><i class="uil uil-graduation-cap"></i> Education</span>
+                    <h3 class="qualification__title">Master's Degree in Computer Science</h3>
+                    <span class="qualification__subtitle">San Jose State University</span>
+                    <div class="qualification__calendar">
+                        <i class="uil uil-calender"></i>
+                        Expected May 2028
+                    </div>
+                </div>
+            </div>
         </div>
 
-        <!-- 2016 - 2019 -->
-        <div class="qualification__item">
-            <div class="qualification__card qualification__card--education">
-                <h3 class="qualification__title">International Baccalaureate Diploma</h3>
-                <span class="qualification__subtitle">EF Academy New York</span>
-                <div class="qualification__calendar">
-                    <i class="uil uil-calender"></i>
-                    2016 - 2019
+        <!-- 2023 -->
+        <div class="qualification__entry">
+            <span class="qualification__year">2023</span>
+            <span class="qualification__dot"></span>
+            <div class="qualification__cards">
+                <div class="qualification__card qualification__card--work qualification__card--highlight">
+                    <span class="qualification__tag"><i class="uil uil-briefcase-alt"></i> Work</span>
+                    <h3 class="qualification__title">Software Implementation Consultant</h3>
+                    <span class="qualification__subtitle">Fast Enterprises • Santa Fe, NM</span>
+                    <div class="qualification__calendar">
+                        <i class="uil uil-calender"></i>
+                        Aug 2023 - July 2026
+                    </div>
                 </div>
             </div>
-            <span class="qualification__dot"></span>
         </div>
 
-        <!-- 2019 - 2023 -->
-        <div class="qualification__item">
-            <div class="qualification__card qualification__card--work">
-                <h3 class="qualification__title">Student Technical Support Specialist</h3>
-                <span class="qualification__subtitle">Santa Cruz - ResNet</span>
-                <div class="qualification__calendar">
-                    <i class="uil uil-calender"></i>
-                    Sept 2021 - Present
-                </div>
-            </div>
-            <div class="qualification__card qualification__card--education">
-                <h3 class="qualification__title">Computer Science</h3>
-                <span class="qualification__subtitle">University of California: Santa Cruz</span>
-                <div class="qualification__calendar">
-                    <i class="uil uil-calender"></i>
-                    2019 - 2023
-                </div>
-            </div>
+        <!-- 2022 -->
+        <div class="qualification__entry">
+            <span class="qualification__year">2022</span>
             <span class="qualification__dot"></span>
+            <div class="qualification__cards">
+                <div class="qualification__card qualification__card--work qualification__card--highlight">
+                    <span class="qualification__tag"><i class="uil uil-briefcase-alt"></i> Work</span>
+                    <h3 class="qualification__title">Network Engineering Intern</h3>
+                    <span class="qualification__subtitle">Equinix Enterprise • Redwood City, CA</span>
+                    <div class="qualification__calendar">
+                        <i class="uil uil-calender"></i>
+                        June 2022 - Sept 2022
+                    </div>
+                </div>
+            </div>
         </div>
 
-        <!-- 2019 - 2023, continued -->
-        <div class="qualification__item">
-            <div class="qualification__card qualification__card--work">
-                <h3 class="qualification__title">More to come</h3>
-                <span class="qualification__subtitle">...</span>
-            </div>
-            <div class="qualification__card qualification__card--education">
-                <h3 class="qualification__title">Minor in Technology &amp; Information Management</h3>
-                <span class="qualification__subtitle">University of California: Santa Cruz</span>
-                <div class="qualification__calendar">
-                    <i class="uil uil-calender"></i>
-                    2019 - 2023
+        <!-- 2021 -->
+        <div class="qualification__entry">
+            <span class="qualification__year">2021</span>
+            <span class="qualification__dot"></span>
+            <div class="qualification__cards">
+                <div class="qualification__card qualification__card--work qualification__card--highlight">
+                    <span class="qualification__tag"><i class="uil uil-briefcase-alt"></i> Work</span>
+                    <h3 class="qualification__title">Student Technical Support Specialist</h3>
+                    <span class="qualification__subtitle">ResNet • Santa Cruz, CA</span>
+                    <div class="qualification__calendar">
+                        <i class="uil uil-calender"></i>
+                        Sept 2021 - June 2023
+                    </div>
                 </div>
             </div>
+        </div>
+
+        <!-- 2019 -->
+        <div class="qualification__entry">
+            <span class="qualification__year">2019</span>
             <span class="qualification__dot"></span>
+            <div class="qualification__cards">
+                <div class="qualification__card qualification__card--education">
+                    <span class="qualification__tag"><i class="uil uil-graduation-cap"></i> Education</span>
+                    <h3 class="qualification__title">Bachelor of Science (B.S.) in Computer Science</h3>
+                    <span class="qualification__subtitle">University of California: Santa Cruz</span>
+                    <div class="qualification__calendar">
+                        <i class="uil uil-calender"></i>
+                        Sept 2019 - June 2023
+                    </div>
+                </div>
+                <div class="qualification__card qualification__card--education">
+                    <span class="qualification__tag"><i class="uil uil-graduation-cap"></i> Education</span>
+                    <h3 class="qualification__title">Minor in Technology &amp; Information Management</h3>
+                    <span class="qualification__subtitle">University of California: Santa Cruz</span>
+                    <div class="qualification__calendar">
+                        <i class="uil uil-calender"></i>
+                        Sept 2019 - June 2023
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2016 -->
+        <div class="qualification__entry">
+            <span class="qualification__year">2016</span>
+            <span class="qualification__dot"></span>
+            <div class="qualification__cards">
+                <div class="qualification__card qualification__card--education">
+                    <span class="qualification__tag"><i class="uil uil-graduation-cap"></i> Education</span>
+                    <h3 class="qualification__title">International Baccalaureate Highschool Diploma</h3>
+                    <span class="qualification__subtitle">EF Academy New York</span>
+                    <div class="qualification__calendar">
+                        <i class="uil uil-calender"></i>
+                        2016 - 2019
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 </section>
