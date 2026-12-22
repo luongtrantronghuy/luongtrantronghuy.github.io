@@ -452,7 +452,7 @@ img {
 }
 
 .skills__list {
-  row-gap: 1.5rem;
+  row-gap: 0rem;
   padding-left: 2.7rem;
 }
 
@@ -875,16 +875,15 @@ img {
 
 /* Contact */
 .contact__container {
-  row-gap: 3rem;
+  row-gap: 1.5rem;
 }
 
 .contact__information {
   display: flex;
-  margin-bottom: var(--mb-2);
 }
 
 .contact__icon {
-  font-size: 2rem;
+  font-size: 1.5rem;
   color: var(--first-color);
   margin-right: var(--mb-0-75);
 }
@@ -1084,7 +1083,6 @@ img {
 
   .skills__container,
   .portfolio__content,
-  .contact__container,
   .footer__container {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1097,6 +1095,13 @@ img {
 }
 
 @media screen and (min-width: 768px) {
+  /* Contact: all three items on one line (stacked on smaller screens) */
+  .contact__container {
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
+    column-gap: 2rem;
+  }
+
   .container {
     margin-right: auto;
     margin-left: auto;
