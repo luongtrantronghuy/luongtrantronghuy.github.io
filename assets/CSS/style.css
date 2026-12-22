@@ -19,6 +19,8 @@
   --container-color: #fff;
   --scroll-bar-color: hsl(var(--hue-color), 12%, 90%);
   --scroll-thumb-color: hsl(var(--hue-color), 69%, 80%);
+  --accent-text-color: hsl(var(--hue-color), 60%, 42%);
+  --highlight-color: hsla(var(--hue-color), 69%, 61%, 0.18);
 
   /* font size     1rem = 16px */
   --body-font: "Poppins", sans-serif;
@@ -74,6 +76,22 @@ body.dark-theme {
   --container-color: hsl(var(--hue-color), 29%, 16%);
   --scroll-bar-color: hsl(var(--hue-color), 12%, 48%);
   --scroll-thumb-color: hsl(var(--hue-color), 69%, 36%);
+  --accent-text-color: hsl(var(--hue-color), 80%, 72%);
+  --highlight-color: hsla(var(--hue-color), 69%, 61%, 0.28);
+}
+
+/* Optional text styles: add to <b>, <i> or <span>, alone or together,
+   e.g. <b class="text-accent text-highlight">. Both follow the dark theme. */
+.text-accent {
+  color: var(--accent-text-color);
+}
+
+.text-highlight {
+  background-color: var(--highlight-color);
+  padding: 0 0.25em;
+  border-radius: 0.25em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 /* base CSS */
@@ -283,6 +301,10 @@ img {
 }
 
 .home__title {
+  font-size: var(--small-font-size);
+}
+
+.home__title_name {
   font-size: var(--big-font-size);
 }
 
