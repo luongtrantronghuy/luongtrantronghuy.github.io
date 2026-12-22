@@ -3,117 +3,67 @@
     <h2 class="section__title">Qualification</h2>
     <span class="section__subtitle">My academic and professional journey</span>
 
-    <div class="qualification__container container">
-        <div class="qualification__tabs">
-            <div class="qualification__button button--flex qualification__active" data-target="#education">
-                <i class="uil uil-graduation-cap qualification__icon"></i>
-                Education
-            </div>
-
-            <div class="qualification__button button--flex" data-target="#work">
-                <i class="uil uil-briefcase-alt qualification__icon"></i>
-                Work
-            </div>
+    <!-- Horizontal timeline, oldest on the left. Each qualification__item is one point on the line:
+         a qualification__card--work card shows above the line, a qualification__card--education card below it. -->
+    <div class="qualification__container__horizontal container">
+        <div class="qualification__legend">
+            <span class="qualification__legend-label qualification__legend-label--work">
+                <i class="uil uil-briefcase-alt qualification__icon"></i> Work
+            </span>
+            <span class="qualification__legend-label qualification__legend-label--education">
+                <i class="uil uil-graduation-cap qualification__icon"></i> Education
+            </span>
         </div>
 
-        <div class="qualification__sections">
-            <!-- Qualification content 1 -->
-            <div class="qualification__content qualification__active" data-content id="education">
-
-                <!-- Qualification 1 -->
-                <div class="qualification__data">
-                    <div>
-                        <h3 class="qualification__title">International Baccalaureate Diploma</h3>
-                        <span class="qualification__subtitle">EF Academy New York</span>
-                        <div class="qualification__calendar">
-                            <i class="uil uil-calender"></i>
-                            2016 - 2019
-                        </div>
-                    </div>
-
-                    <div>
-                        <span class="qualification__rounder"></span>
-                        <span class="qualification__line"></span>
-                    </div>
-                </div>
-
-                <!-- Qualification 2 -->
-                <div class="qualification__data">
-                    <div></div>
-
-                    <div>
-                        <span class="qualification__rounder"></span>
-                        <span class="qualification__line"></span>
-                    </div>
-
-                    <div>
-                        <h3 class="qualification__title">Computer Science</h3>
-                        <span class="qualification__subtitle">University of California: Santa Cruz</span>
-                        <div class="qualification__calendar">
-                            <i class="uil uil-calender"></i>
-                            2019 - 2023
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Qualification 3 -->
-                <div class="qualification__data">
-                    <div>
-                        <h3 class="qualification__title">Minor in Technology & Information Management</h3>
-                        <span class="qualification__subtitle">University of California: Santa Cruz</span>
-                        <div class="qualification__calendar">
-                            <i class="uil uil-calender"></i>
-                            2019 - 2023
-                        </div>
-                    </div>
-
-                    <div>
-                        <span class="qualification__rounder"></span>
-                        <!-- <span class="qualification__line"></span> -->
-                    </div>
-
+        <!-- 2016 - 2019 -->
+        <div class="qualification__item">
+            <div class="qualification__card qualification__card--education">
+                <h3 class="qualification__title">International Baccalaureate Diploma</h3>
+                <span class="qualification__subtitle">EF Academy New York</span>
+                <div class="qualification__calendar">
+                    <i class="uil uil-calender"></i>
+                    2016 - 2019
                 </div>
             </div>
+            <span class="qualification__dot"></span>
+        </div>
 
-            <!-- Qualification content 2 -->
-            <div class="qualification__content" data-content id="work">
-
-                <!-- Qualification 1 -->
-                <div class="qualification__data">
-                    <div>
-                        <h3 class="qualification__title">Student Technical Support Specialist</h3>
-                        <span class="qualification__subtitle">Santa Cruz - ResNet</span>
-                        <div class="qualification__calendar">
-                            <i class="uil uil-calender"></i>
-                            Sept 2021 - Present
-                        </div>
-                    </div>
-
-                    <div>
-                        <span class="qualification__rounder"></span>
-                        <span class="qualification__line"></span>
-                    </div>
-                </div>
-
-                <!-- Qualification 2 -->
-                <div class="qualification__data">
-                    <div></div>
-
-                    <div>
-                        <span class="qualification__rounder"></span>
-                        <!-- <span class="qualification__line"></span> -->
-                    </div>
-
-                    <div>
-                        <h3 class="qualification__title">More to come</h3>
-                        <span class="qualification__subtitle">...</span>
-                        <!-- <div class="qualification__calendar">
-                            <i class="uil uil-calender"></i>
-                            2019 - 2023
-                        </div> -->
-                    </div>
+        <!-- 2019 - 2023 -->
+        <div class="qualification__item">
+            <div class="qualification__card qualification__card--work">
+                <h3 class="qualification__title">Student Technical Support Specialist</h3>
+                <span class="qualification__subtitle">Santa Cruz - ResNet</span>
+                <div class="qualification__calendar">
+                    <i class="uil uil-calender"></i>
+                    Sept 2021 - Present
                 </div>
             </div>
+            <div class="qualification__card qualification__card--education">
+                <h3 class="qualification__title">Computer Science</h3>
+                <span class="qualification__subtitle">University of California: Santa Cruz</span>
+                <div class="qualification__calendar">
+                    <i class="uil uil-calender"></i>
+                    2019 - 2023
+                </div>
+            </div>
+            <span class="qualification__dot"></span>
+        </div>
+
+        <!-- 2019 - 2023, continued -->
+        <div class="qualification__item">
+            <div class="qualification__card qualification__card--work">
+                <h3 class="qualification__title">More to come</h3>
+                <span class="qualification__subtitle">...</span>
+            </div>
+            <div class="qualification__card qualification__card--education">
+                <h3 class="qualification__title">Minor in Technology &amp; Information Management</h3>
+                <span class="qualification__subtitle">University of California: Santa Cruz</span>
+                <div class="qualification__calendar">
+                    <i class="uil uil-calender"></i>
+                    2019 - 2023
+                </div>
+            </div>
+            <span class="qualification__dot"></span>
         </div>
     </div>
 </section>
