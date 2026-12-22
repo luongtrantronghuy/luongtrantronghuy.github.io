@@ -74,20 +74,36 @@ navLink.forEach(n => n.addEventListener('click', linkAction))
 const skillsContent = document.getElementsByClassName('skills__content')
 const skillsHeader = document.querySelectorAll('.skills__header')
 
-function skillsToggle(){
-    let itemClass = this.parentNode.className
+// Animates the list's height between 0 and its full height. CSS can't transition
+// to height: auto, so we animate to the measured pixel height, then hand the
+// height back to the CSS classes when the transition ends.
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
 
-    // Close all skillsContent before opening the clicked one
-    //for(i = 0; i < skillsContent.length; i++){
-    //    skillsContent[i].className = 'skills__content skills__close'
-    //}
-    
-    if(itemClass == 'skills__content skills__close'){
-        this.parentNode.className = 'skills__content skills__open'
+function skillsToggle(){
+    const content = this.parentNode
+    const list = content.querySelector('.skills__list')
+    const opening = content.classList.contains('skills__close')
+
+    // Respect the system "reduce motion" setting: just switch, no animation
+    if(reduceMotion.matches){
+        content.classList.toggle('skills__open', opening)
+        content.classList.toggle('skills__close', !opening)
+        return
     }
-    else if(itemClass == 'skills__content skills__open'){
-        this.parentNode.className = 'skills__content skills__close'
-    }
+
+    // Start from the current height (also right if clicked mid-animation)
+    list.style.height = list.getBoundingClientRect().height + 'px'
+    content.classList.toggle('skills__open', opening)
+    content.classList.toggle('skills__close', !opening)
+    list.offsetHeight // force the browser to apply the start height first
+
+    list.style.height = opening ? list.scrollHeight + 'px' : '0px'
+
+    list.addEventListener('transitionend', function done(e){
+        if(e.propertyName !== 'height') return
+        list.style.height = '' // back to the class: max-content when open, 0 when closed
+        list.removeEventListener('transitionend', done)
+    })
 }
 
 skillsHeader.forEach((el) => {

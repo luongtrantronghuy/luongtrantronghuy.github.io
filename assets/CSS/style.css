@@ -476,6 +476,8 @@ img {
 .skills__list {
   row-gap: 0rem;
   padding-left: 2.7rem;
+  overflow: hidden;
+  transition: height 0.4s ease, margin-bottom 0.4s ease;
 }
 
 .skills__titles {
@@ -546,14 +548,19 @@ img {
 
 .skills__close .skills__list {
   height: 0;
-  overflow: hidden;
-  /* transition: .3s; */
+  margin-bottom: 0;
 }
 
 .skills__open .skills__list {
   height: max-content;
   margin-bottom: var(--mb-2-5);
-  /* transition: .3s; */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skills__list,
+  .skills__arrow {
+    transition: none;
+  }
 }
 
 .skills__open .skills__arrow {
